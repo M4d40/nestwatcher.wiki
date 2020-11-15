@@ -1,0 +1,21 @@
+# Nest Watcher
+
+- Understanding mechanics
+  - How nests work in-game
+  - How the script analyzes nests
+- Getting Started
+  - Switching from v1 to v2
+  - First time install
+- Configuration
+  - Config files
+    - config.ini
+    - areas.json
+    - settings.json
+    - discord.json
+  - Data files
+    - area_data
+    - custom_emotes.json
+  - Command line arguments
+- Tools
+  - Renaming Nests using Discord
+  - Fetching new names from OSM
